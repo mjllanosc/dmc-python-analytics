@@ -5,12 +5,6 @@ Este caso de estudio es desarrollado como un proyecto aplicado, cuyo entregable 
 
 El objetivo principal de este proyecto no es construir modelos predictivos, sino analizar, limpiar, transformar y visualizar los datos para identificar patrones asociados a la fuga de clientes (Churn), aplicando de manera integrada los conceptos y conocimientos adquiridos a lo largo de la especialización de Python Analytics.
 
-## 📸 Capturas de la app
-*(Puedes agregar aquí las capturas de pantalla reales de las distintas secciones de tu aplicación)*
-
-*Por ejemplo:*
-<img src="resources/logo_dmc_institute.png" width="300">
-
 ## 🚀 Instrucciones de ejecución
 
 1. **Clonar el repositorio:**
@@ -44,3 +38,23 @@ El objetivo principal de este proyecto no es construir modelos predictivos, sino
 - **Aplicación Desplegada:** [Streamlit Cloud - dmc-python-analytics](https://dmc-python-analytics-mjllanosc.streamlit.app/)
 - **Repositorio en GitHub:** [dmc-python-analytics](https://github.com/mjllanosc/dmc-python-analytics)
 - **Autor:** Merwin Johel Llanos Cueva (Módulo: Python Analytics, 2026)
+
+## 📸 Capturas de la app
+
+**Home**
+<img src="capturas/home.png" width="800">
+
+**Carga del dataset**
+<img src="capturas/step01.png" width="800">
+
+**Análisis de valores faltantes**
+<img src="capturas/step04.png" width="800">
+
+**Análisis bivariado (numérico vs categórico)**
+<img src="capturas/step07.png" width="800">
+
+**Análisis bivariado (categórico vs categórico)**
+<img src="capturas/step08.png" width="800">
+
+**Hallazgos clave**
+<img src="capturas/step10.png" width="800">
